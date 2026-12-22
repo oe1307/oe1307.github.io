@@ -1,23 +1,11 @@
-#profile .row {
+.profile-layout {
   display: grid;
   grid-template-columns: 200px minmax(0, 1fr);
   gap: 36px;
   margin: 20px 0 0;
 }
 
-/* Bootstrap's clearfix pseudo-elements would occupy grid cells. */
-#profile .row::before,
-#profile .row::after {
-  display: none;
-}
-
-#profile .col-md-4,
-#profile .col-md-8 {
-  width: auto;
-  padding: 0;
-}
-
-#profile .col-md-4 {
+.identity {
   text-align: center;
 }
 
@@ -26,6 +14,7 @@
   max-width: 180px;
   height: auto;
   border-radius: 50%;
+  vertical-align: middle;
 }
 
 #education h2 {
@@ -37,7 +26,12 @@
   border-bottom: 1px solid var(--rule);
 }
 
-#profile .list-unstyled li + li {
+#profile ul {
+  list-style: none;
+  padding: 0;
+}
+
+:is(#education, #interests) li + li {
   margin-top: 6px;
 }
 
@@ -58,12 +52,16 @@
   flex-direction: column;
   align-items: center;
   gap: 8px;
+  text-align: center;
   font-size: 14px;
   text-decoration: none;
 }
 
-#links .fa-inverse {
-  color: var(--on-accent);
+#links svg {
+  background: currentColor;
+  fill: var(--on-accent);
+  border-radius: 50%;
+  padding: 9px;
 }
 
 #links a:hover, #links a:focus {
@@ -72,7 +70,7 @@
 }
 
 @media (max-width: 680px) {
-  #profile .row {
+  .profile-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 20px;
   }

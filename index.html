@@ -72,15 +72,6 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="./bootstrap.min.css" />
-  <script
-    src="https://kit.fontawesome.com/7aa6324f76.js"
-    crossorigin="anonymous"
-  ></script>
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
-  />
   <link rel="stylesheet" href="./style.css" />
   <link rel="stylesheet" href="./top_page.css" />
   <link rel="icon" href="./images/icon.png" />
@@ -102,17 +93,23 @@
     </nav>
   </header>
 
-  <main id="profile" class="container" tabindex="-1">
-    <div class="row">
-      <div class="col-md-4">
-        <img src="./images/IssaOe.png" alt="Portrait of Issa Oe" width="405" height="408" />
+  <main id="profile" tabindex="-1">
+    <div class="profile-layout">
+      <div class="identity">
+        <picture>
+          <source
+            type="image/webp"
+            srcset="./images/IssaOe-180.webp 1x, ./images/IssaOe-360.webp 2x"
+          />
+          <img src="./images/IssaOe.jpg" alt="Portrait of Issa Oe" width="405" height="408" fetchpriority="high" />
+        </picture>
         <h1>Issa Oe</h1>
       </div>
 
-      <div class="col-md-8">
+      <div>
         <section id="education">
           <h2>Experience &amp; Education</h2>
-          <ul class="list-unstyled">
+          <ul>
             <li>Bachelor’s degree in Mathematics, Kyushu University, 2018–2022</li>
             <li>Master’s degree in Mathematics, Kyushu University, 2022–2024</li>
             <li>NTT Inc., 2024–Present</li>
@@ -121,7 +118,7 @@
 
         <section id="interests">
           <h2>Current Research Interests</h2>
-          <ul class="list-unstyled">
+          <ul>
             <li>Optical quantum computing</li>
             <li>Quantum compilation and optimization</li>
             <li>Bosonic quantum error correction</li>
@@ -129,7 +126,7 @@
           </ul>
 
           <h2>Previous Research Interests</h2>
-          <ul class="list-unstyled">
+          <ul>
             <li>Adversarial machine learning</li>
             <li>Discrete optimization</li>
             <li>Graph theory</li>
@@ -139,32 +136,30 @@
         <section id="links">
           <h2>Links</h2>
 
-          <ul class="list-inline text-center">
+          <ul>
             <li>
               <a href="https://github.com/oe1307">
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="./images/social.svg#github"></use>
+                </svg>
                 <span lang="en">GitHub</span>
               </a>
             </li>
 
             <li>
               <a href="https://www.linkedin.com/in/oe1307">
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="./images/social.svg#linkedin-in"></use>
+                </svg>
                 <span lang="en">LinkedIn</span>
               </a>
             </li>
 
             <li>
               <a rel="me" href="https://orcid.org/0009-0001-7216-2143">
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa-brands fa-orcid fa-stack-2x"></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="./images/social.svg#orcid"></use>
+                </svg>
                 <span lang="en">ORCID</span>
               </a>
             </li>
@@ -173,21 +168,17 @@
               <a
                 href="https://scholar.google.com/citations?hl=ja&amp;user=GdGw7nIAAAAJ"
               >
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i
-                    class="fa-brands fa-google-scholar fa-stack-1x fa-inverse"
-                  ></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="./images/social.svg#google-scholar"></use>
+                </svg>
                 <span lang="en">Google Scholar</span>
               </a>
             </li>
             <li>
               <a href="https://www.instagram.com/issa130708/">
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="./images/social.svg#instagram"></use>
+                </svg>
                 <span lang="en">Instagram</span>
               </a>
             </li>
