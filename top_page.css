@@ -1,7 +1,3 @@
-.navbar-brand#name {
-  border-bottom: 2px solid #153d2b;
-}
-
 #profile .row {
   display: grid;
   grid-template-columns: 200px minmax(0, 1fr);
@@ -38,7 +34,7 @@
 
 #profile h2 {
   padding-bottom: 10px;
-  border-bottom: 1px solid #cfddd5;
+  border-bottom: 1px solid var(--rule);
 }
 
 #profile .list-unstyled li + li {
@@ -66,8 +62,12 @@
   text-decoration: none;
 }
 
+#links .fa-inverse {
+  color: var(--on-accent);
+}
+
 #links a:hover, #links a:focus {
-  color: #103e30;
+  color: var(--hover);
   text-decoration: underline;
 }
 

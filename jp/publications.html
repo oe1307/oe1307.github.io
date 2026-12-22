@@ -159,19 +159,15 @@
 <body>
   <a class="skip-link" href="#publications-list">本文へ移動</a>
   <header id="top" tabindex="-1">
-    <nav class="navbar navbar-default navbar-static-top" aria-label="メイン">
-      <div class="container">
-        <div class="navbar-brand" id="name">
-          <a href="./index.html">プロフィール</a>
-        </div>
-        <div class="navbar-brand" id="publications">
-          <a href="./publications.html" aria-current="page">業績</a>
-        </div>
-        <div id="language">
-          <a href="../publications.html" lang="en" hreflang="en">English</a>
-          <span aria-hidden="true">/</span>
-          <span lang="ja">日本語</span>
-        </div>
+    <nav class="site-nav" aria-label="メイン">
+      <a class="brand" href="./index.html">小江 一茶</a>
+      <div class="page-links">
+        <a href="./index.html">プロフィール</a>
+        <a href="./publications.html" aria-current="page">業績</a>
+      </div>
+      <div class="languages" role="group" aria-label="言語">
+        <a href="../publications.html" lang="en" hreflang="en">English</a>
+        <span lang="ja">日本語</span>
       </div>
     </nav>
   </header>
@@ -205,6 +201,7 @@
         <details>
           <summary aria-describedby="oe2026bell-title">研究概要</summary>
           <p>回転対称な猫符号のベル状態を、ビームスプリッターと光子数測定で識別する方法を提案しました。光子損失が識別の成功確率に与える影響を評価しました。</p>
+          <p>損失がない理想条件では、回転対称性の次数によらず、振幅を大きくすると成功確率が1に近づくことを示しました。</p>
           <a href="https://doi.org/10.1103/rdjr-c5dp" id="oe2026bell-link5" aria-labelledby="oe2026bell-link5 oe2026bell-title">原文の抄録 ↗</a>
         </details>
       </article>
@@ -223,6 +220,7 @@
         <details>
           <summary aria-describedby="yamamura2024balance-title">研究概要</summary>
           <p>探索範囲を広げる操作と局所的に解を改善する操作のバランスが、敵対的攻撃による頑健性評価の性能と効率に与える影響を調べました。</p>
+          <p>複数の探索戦略について、誤分類を引き起こす入力を見つけるまでの時間を比較しました。入力によって有効な戦略が異なることから、複数の戦略を組み合わせる方法を検討しました。</p>
           <a href="https://openreview.net/forum?id=mK6TwmInTg" id="yamamura2024balance-link5" aria-labelledby="yamamura2024balance-link5 yamamura2024balance-title">原文の抄録 ↗</a>
         </details>
       </article>
@@ -234,11 +232,13 @@
         <p class="venue" lang="en">Japan Journal of Industrial and Applied Mathematics, 41(1), pp. 447–474</p>
         <div class="resources">
           <a href="https://doi.org/10.1007/s13160-023-00619-1" id="ishikura2024scheduling-link1" aria-labelledby="ishikura2024scheduling-link1 ishikura2024scheduling-title">DOI</a>
+          <a href="https://api.lib.kyushu-u.ac.jp/opac_download_md/7182309/math0281.pdf#page=29" id="ishikura2024scheduling-material" aria-labelledby="ishikura2024scheduling-material ishikura2024scheduling-title">関連資料・石倉弘貴氏の博士論文 第3章（PDF）</a>
           <a href="#ishikura2024scheduling" id="ishikura2024scheduling-link2" aria-labelledby="ishikura2024scheduling-link2 ishikura2024scheduling-title">固定リンク</a>
         </div>
         <details>
           <summary aria-describedby="ishikura2024scheduling-title">研究概要</summary>
           <p>自動倉庫で複数の搬送機器がいつどこを移動するかを、時間拡大ネットワークで表現しました。このモデルを用いて機器の運行計画を立てます。</p>
+          <p>各搬送要求の処理時間の合計を最小化し、最適化の結果を倉庫で実行できる作業順序に変換します。</p>
           <a href="https://doi.org/10.1007/s13160-023-00619-1" id="ishikura2024scheduling-link3" aria-labelledby="ishikura2024scheduling-link3 ishikura2024scheduling-title">原文の抄録 ↗</a>
         </details>
       </article>
@@ -261,6 +261,7 @@
         <details>
           <summary aria-describedby="yamamura2025reacg-title">研究概要</summary>
           <p>モデルの出力の多様性がニューラルネットワークの頑健性評価に与える影響を調べ、提案手法のReACGを既存手法と比較しました。</p>
+          <p>実験では、連続する探索点の距離が大きいほどモデルの出力が多様になる傾向が見られました。従来のACGに対する改善は、特にImageNetのモデルで顕著でした。</p>
           <a href="https://doi.org/10.1007/978-981-97-8702-9_4" id="yamamura2025reacg-link6" aria-labelledby="yamamura2025reacg-link6 yamamura2025reacg-title">原文の抄録 ↗</a>
         </details>
       </article>
@@ -280,6 +281,7 @@
         <details>
           <summary aria-describedby="oe2024superpixel-title">研究概要</summary>
           <p>画像の輪郭に沿って画素をまとめるスーパーピクセルを用いて、画像分類器の頑健性を評価しました。画像を規則的な格子に分割する方法と比較しています。</p>
+          <p>評価したモデルでは、Superpixel Attackの攻撃成功率が比較対象の既存手法よりも平均2.10%向上しました。</p>
           <a href="https://doi.org/10.1007/978-981-99-8388-9_12" id="oe2024superpixel-link6" aria-labelledby="oe2024superpixel-link6 oe2024superpixel-title">原文の抄録 ↗</a>
         </details>
       </article>
@@ -294,11 +296,13 @@
           <a href="https://proceedings.mlr.press/v162/yamamura22a/yamamura22a.pdf" id="yamamura2022acg-link2" aria-labelledby="yamamura2022acg-link2 yamamura2022acg-title">PDF</a>
           <a href="https://arxiv.org/abs/2206.09628" id="yamamura2022acg-link3" aria-labelledby="yamamura2022acg-link3 yamamura2022acg-title">arXiv</a>
           <a href="https://github.com/yamamura-k/ACG" id="yamamura2022acg-link4" aria-labelledby="yamamura2022acg-link4 yamamura2022acg-title">コード</a>
+          <a href="https://icml.cc/media/icml-2022/Slides/16956.pdf" id="yamamura2022acg-material" aria-labelledby="yamamura2022acg-material yamamura2022acg-title">ICML発表スライド（PDF）</a>
           <a href="#yamamura2022acg" id="yamamura2022acg-link5" aria-labelledby="yamamura2022acg-link5 yamamura2022acg-title">固定リンク</a>
         </div>
         <details>
           <summary aria-describedby="yamamura2022acg-title">研究概要</summary>
           <p>共役勾配法を応用したニューラルネットワークの頑健性評価手法を提案しました。探索の多様性を測る指標を導入し、手法による探索経路の違いを分析しました。</p>
+          <p>評価したモデルの多くで、Auto-PGDより少ない反復回数でより多くの敵対的事例を発見しました。</p>
           <a href="https://proceedings.mlr.press/v162/yamamura22a.html" id="yamamura2022acg-link6" aria-labelledby="yamamura2022acg-link6 yamamura2022acg-title">原文の抄録 ↗</a>
         </details>
       </article>
@@ -306,9 +310,19 @@
 
     <section id="talks" tabindex="-1">
       <h2>学会発表</h2>
-      <ul lang="en">
-        <li> <strong>Issa Oe</strong>, Superpixel Attack: Enhancing Black-Box Adversarial Attack with Image-Driven Division Areas, <a href="https://ajcai2023.org">Australasian Joint Conference on Artificial Intelligence 2023</a>, 28 November – 1 December 2023. </li>
-        <li> <strong>Issa Oe</strong>, Improvement of black-box adversarial attacks based on discrete optimization using Superpixel, <a href="https://optimizationworkshop2023.zib.de"> The 7th ZIB-IMI-ISM-NUS-RIKEN-MODAL Workshop on Future Algorithms and Applications</a>, 27–30 September 2023. </li>
+      <ul>
+        <li>
+          <h3 lang="en">Superpixel Attack: Enhancing Black-Box Adversarial Attack with Image-Driven Division Areas</h3>
+          <p><strong>小江 一茶</strong> · <a href="https://ajcai2023.org" lang="en">Australasian Joint Conference on Artificial Intelligence 2023</a></p>
+          <p class="venue">国際会議 · 2023年11月28日〜12月1日</p>
+          <a href="#oe2024superpixel">関連論文・コード</a>
+        </li>
+        <li>
+          <h3 lang="en">Improvement of black-box adversarial attacks based on discrete optimization using Superpixel</h3>
+          <p><strong>小江 一茶</strong> · <a href="https://optimizationworkshop2023.zib.de" lang="en">The 7th ZIB-IMI-ISM-NUS-RIKEN-MODAL Workshop on Future Algorithms and Applications</a></p>
+          <p class="venue">ワークショップ · ベルリン · 2023年9月27〜30日</p>
+          <a href="https://www.zib.de/news/7th-zib-imi-ism-nus-riken-modal-workshop-was-held-zib-27-30092023">ZIBによる開催報告</a>
+        </li>
       </ul>
     </section>
 
@@ -350,7 +364,20 @@
         <li> <a href="https://drive.google.com/file/d/13RQHt7N1D4RXKYv8WifyUbYcK7AzLUGL/view?usp=sharing">修士課程における業績一覧</a> </li>
       </ul>
     </section>
-    <a href="#top">ページ上部へ ↑</a>
   </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>小江 一茶</strong><br />
+        最終更新日 <time datetime="2026-12-22">2026年12月22日</time>
+      </div>
+      <div class="footer-links">
+        <a href="https://orcid.org/0009-0001-7216-2143">ORCID</a>
+        <a href="https://github.com/oe1307">GitHub</a>
+        <a href="#top">ページ上部へ ↑</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
