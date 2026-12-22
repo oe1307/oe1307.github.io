@@ -13,10 +13,12 @@ async function addCitations() {
     const panel = document.createElement("details");
     const heading = document.createElement("summary");
     heading.textContent = "BibTeX";
+    heading.setAttribute("aria-describedby", key + "-title");
     const citation = document.createElement("pre");
     citation.textContent = entry.trim();
     const copy = document.createElement("button");
     copy.type = "button";
+    copy.setAttribute("aria-describedby", key + "-title");
     copy.textContent = ja ? "BibTeXをコピー" : "Copy BibTeX";
     const status = document.createElement("span");
     status.setAttribute("role", "status");

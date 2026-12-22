@@ -86,117 +86,119 @@
   <link rel="icon" href="./images/icon.png" />
   <link rel="apple-touch-icon" href="./images/icon.png" />
 </head>
-
-<header>
-  <div class="navbar navbar-default navbar-static-top">
-    <div class="container">
-      <div class="navbar-brand" id="name">
-        <a href="./index.html">Profile</a>
-      </div>
-      <div class="navbar-brand" id="publications">
-        <a href="./publications.html">Publications</a>
-      </div>
-      <div id="language">
-        <a href="./index.html" style="color: #000">English</a> /
-        <a href="./jp/index.html">日本語</a>
-      </div>
-    </div>
-  </div>
-</header>
-
 <body>
-  <div id="profile">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4">
-          <img src="./images/IssaOe.png" />
-          <h1>Issa Oe</h1>
+  <a class="skip-link" href="#profile">Skip to main content</a>
+  <header id="top" tabindex="-1">
+    <nav class="navbar navbar-default navbar-static-top" aria-label="Main">
+      <div class="container">
+        <div class="navbar-brand" id="name">
+          <a href="./index.html" aria-current="page">Profile</a>
         </div>
-
-        <div class="col-md-8">
-          <div id="education">
-            <h2>Experience &amp; Education</h2>
-            <ul class="list-unstyled">
-              <li>Bachelor’s degree in Mathematics, Kyushu University, 2018–2022</li>
-              <li>Master’s degree in Mathematics, Kyushu University, 2022–2024</li>
-              <li>NTT Inc., 2024–Present</li>
-            </ul>
-          </div>
-
-          <div id="interests">
-            <h2>Current Research Interests</h2>
-            <ul class="list-unstyled">
-              <li>Optical quantum computing</li>
-              <li>Quantum compilation and optimization</li>
-              <li>Bosonic quantum error correction</li>
-              <li>Software acceleration</li>
-            </ul>
-
-            <h2>Previous Research Interests</h2>
-            <ul class="list-unstyled">
-              <li>Adversarial machine learning</li>
-              <li>Discrete optimization</li>
-              <li>Graph theory</li>
-            </ul>
-          </div>
-
-          <div id="links">
-            <h2>Links</h2>
-
-            <ul class="list-inline text-center">
-              <li>
-                <a href="https://github.com/oe1307">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-
-              <li>
-                <a href="https://www.linkedin.com/in/oe1307">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-
-              <li>
-                <a rel="me" href="https://orcid.org/0009-0001-7216-2143">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa-brands fa-orcid fa-stack-2x"></i>
-                  </span>
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="https://scholar.google.com/citations?hl=ja&user=GdGw7nIAAAAJ"
-                >
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i
-                      class="fa-brands fa-google-scholar fa-stack-1x fa-inverse"
-                    ></i>
-                  </span>
-                </a>
-              </li>
-              <li>
-                <a href="https://www.instagram.com/issa130708/">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-            </ul>
-          </div>
+        <div class="navbar-brand" id="publications">
+          <a href="./publications.html">Publications</a>
+        </div>
+        <div id="language">
+          <span lang="en">English</span>
+          <span aria-hidden="true">/</span>
+          <a href="./jp/index.html" lang="ja" hreflang="ja">日本語</a>
         </div>
       </div>
-    </div>
-  </div>
-</body>
+    </nav>
+  </header>
 
-<footer></footer>
+  <main id="profile" class="container" tabindex="-1">
+    <div class="row">
+      <div class="col-md-4">
+        <img src="./images/IssaOe.png" alt="Portrait of Issa Oe" width="405" height="408" />
+        <h1>Issa Oe</h1>
+      </div>
+
+      <div class="col-md-8">
+        <section id="education">
+          <h2>Experience &amp; Education</h2>
+          <ul class="list-unstyled">
+            <li>Bachelor’s degree in Mathematics, Kyushu University, 2018–2022</li>
+            <li>Master’s degree in Mathematics, Kyushu University, 2022–2024</li>
+            <li>NTT Inc., 2024–Present</li>
+          </ul>
+        </section>
+
+        <section id="interests">
+          <h2>Current Research Interests</h2>
+          <ul class="list-unstyled">
+            <li>Optical quantum computing</li>
+            <li>Quantum compilation and optimization</li>
+            <li>Bosonic quantum error correction</li>
+            <li>Software acceleration</li>
+          </ul>
+
+          <h2>Previous Research Interests</h2>
+          <ul class="list-unstyled">
+            <li>Adversarial machine learning</li>
+            <li>Discrete optimization</li>
+            <li>Graph theory</li>
+          </ul>
+        </section>
+
+        <section id="links">
+          <h2>Links</h2>
+
+          <ul class="list-inline text-center">
+            <li>
+              <a href="https://github.com/oe1307">
+                <span class="fa-stack fa-xl" aria-hidden="true">
+                  <i class="fa fa-circle fa-stack-2x"></i>
+                  <i class="fa fa-github fa-stack-1x fa-inverse"></i>
+                </span>
+                <span lang="en">GitHub</span>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.linkedin.com/in/oe1307">
+                <span class="fa-stack fa-xl" aria-hidden="true">
+                  <i class="fa fa-circle fa-stack-2x"></i>
+                  <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
+                </span>
+                <span lang="en">LinkedIn</span>
+              </a>
+            </li>
+
+            <li>
+              <a rel="me" href="https://orcid.org/0009-0001-7216-2143">
+                <span class="fa-stack fa-xl" aria-hidden="true">
+                  <i class="fa-brands fa-orcid fa-stack-2x"></i>
+                </span>
+                <span lang="en">ORCID</span>
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://scholar.google.com/citations?hl=ja&amp;user=GdGw7nIAAAAJ"
+              >
+                <span class="fa-stack fa-xl" aria-hidden="true">
+                  <i class="fa fa-circle fa-stack-2x"></i>
+                  <i
+                    class="fa-brands fa-google-scholar fa-stack-1x fa-inverse"
+                  ></i>
+                </span>
+                <span lang="en">Google Scholar</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/issa130708/">
+                <span class="fa-stack fa-xl" aria-hidden="true">
+                  <i class="fa fa-circle fa-stack-2x"></i>
+                  <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
+                </span>
+                <span lang="en">Instagram</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
 </html>
