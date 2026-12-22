@@ -1,4 +1,5 @@
 <!doctype html>
+<html lang="ja">
 <head>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta charset="utf-8" />
@@ -13,16 +14,18 @@
   <link rel="stylesheet" href="../publications.css" />
   <link rel="icon" href="../images/icon.png" />
   <link rel="apple-touch-icon" href="../images/icon.png" />
+  <script defer src="../publications.js"></script>
 </head>
+<body>
 
-<header>
+<header id="top">
   <div class="navbar navbar-default navbar-static-top">
     <div class="container">
       <div class="navbar-brand" id="name">
         <a href="./index.html">プロフィール</a>
       </div>
       <div class="navbar-brand" id="publications">
-        <a href="./publications.html">業績</a>
+        <a aria-current="page" href="./publications.html">業績</a>
       </div>
       <div id="language">
         <a href="../publications.html">English</a> /
@@ -32,147 +35,181 @@
   </div>
 </header>
 
-<body>
-  <div class="container" id="publications-list">
-    <ul>
-      <h2>査読付き国際会議論文</h2>
-      <ol class="contents">
-        <li>
-          Keiichiro Yamamura, <b><u>Issa Oe</u></b
-          >, Hiroki Ishikura, Katsuki Fujisawa,
-          <a href="https://doi.org/10.1007/978-981-97-8702-9_4"
-            >Enhancing Output Diversity Improves Conjugate Gradient-Based
-            Adversarial Attacks</a
-          >, 4th International Conference on Pattern Recognition and Artificial
-          Intelligence (ICPRAI 2024), pp. 47–61.
-          [<a href="https://arxiv.org/abs/2408.03972">arXiv:2408.03972</a>]
-        </li>
-        <li>
-          <b><u>Issa Oe</u></b
-          >, Keiichiro Yamamura, Hiroki Ishikura, Ryo Hamahira, Katsuki
-          Fujisawa,
-          <a
-            href="https://link.springer.com/chapter/10.1007/978-981-99-8388-9_12"
-            >Superpixel Attack: Enhancing Black-Box Adversarial Attack with
-            Image-Driven Division Areas</a
-          >, Australasian Joint Conference on Artificial Intelligence 2023, 28 November – 1 December 2023.
-        </li>
-        <li>
-          Keiichiro Yamamura, Haruki Sato, Nariaki Tateiwa, Nozomi Hata, Toru
-          Mitsutake, <b><u>Issa Oe</u></b
-          >, Hiroki Ishikura, Katsuki Fujisawa,
-          <a href="https://proceedings.mlr.press/v162/yamamura22a.html"
-            >Diversified Adversarial Attacks based on Conjugate Gradient
-            Method</a
-          >, Proceedings of the 39th International Conference on Machine Learning
-          (ICML 2022), PMLR 162, pp. 24872–24894, 17–23 July 2022.
-        </li>
-      </ol>
+  <main id="publications-list">
+    <h1>研究業績</h1>
+    <nav aria-label="業績の分類">
+      <a href="#journals">学術誌論文</a>
+      <a href="#conferences">国際会議論文</a>
+      <a href="#talks">学会発表</a>
+      <a href="#patents">特許</a>
+      <a href="#books">書籍</a>
+      <a href="#awards">表彰</a>
+      <a href="#thesis">修士課程</a>
+    </nav>
+    <a id="bibliography" href="../publications.bib" download>論文6件のBibTeXをダウンロード</a>
 
-      <h2>査読付き学術誌論文</h2>
-      <ol class="contents">
-        <li>
-          <b><u>Issa Oe</u></b
-          >, Suguru Endo and Rui Asaoka,
-          <a href="https://doi.org/10.1103/rdjr-c5dp"
-            >Linear-optical Bell-state measurement for rotation-symmetric cat
-            codes</a
-          >, Physical Review Applied（2026年12月9日採択）
-          [<a href="https://arxiv.org/abs/2606.22832">arXiv:2606.22832</a>]
-        </li>
-        <li>
-          Keiichiro Yamamura, <b><u>Issa Oe</u></b
-          >, Nozomi Hata, Hiroki Ishikura, Katsuki Fujisawa,
-          <a href="https://openreview.net/forum?id=mK6TwmInTg"
-            >Appropriate Balance of Diversification and Intensification Improves
-            Performance and Efficiency of Adversarial Attacks</a
-          >, Transactions on Machine Learning Research (TMLR), May 2024.
-        </li>
-        <li>
-          Ishikura Hiroki, Tateiwa Nariaki, Egi Shingo, <b><u>Oe Issa</u></b
-          >, Hata Nozomi, Mitsutake Toru, Yamamura Keiichiro, Fujii Miyu,
-          Fujisawa Katsuki,
-          <a href="https://link.springer.com/article/10.1007/s13160-023-00619-1"
-            >Scheduling system for automated storage and retrieval system with
-            multiple machines using a time-expanded network</a
-          >, Japan Journal of Industrial and Applied Mathematics, Springer, DOI
-          : 10.1007/s13160-023-00619-1
-        </li>
-      </ol>
+    <section id="journals">
+      <h2>学術誌論文</h2>
+      <article id="oe2026bell">
+        <div class="meta">2026年12月9日採択 <span>代表論文</span></div>
+        <h3 lang="en"><a href="https://doi.org/10.1103/rdjr-c5dp">Linear-optical Bell-state measurement for rotation-symmetric cat codes</a></h3>
+        <p lang="en"><strong>Issa Oe</strong>, Suguru Endo, Rui Asaoka</p>
+        <p class="venue" lang="en">Physical Review Applied</p>
+        <div class="resources">
+          <a href="https://doi.org/10.1103/rdjr-c5dp">DOI</a>
+          <a href="https://arxiv.org/pdf/2606.22832">PDF</a>
+          <a href="https://arxiv.org/abs/2606.22832">arXiv</a>
+          <a href="#oe2026bell">固定リンク</a>
+        </div>
+        <details>
+          <summary>研究概要</summary>
+          <p>回転対称な猫符号のベル状態を、ビームスプリッターと光子数測定で識別する方法を提案しました。光子損失が識別の成功確率に与える影響を評価しました。</p>
+          <a href="https://doi.org/10.1103/rdjr-c5dp">原文の抄録 ↗</a>
+        </details>
+      </article>
 
+      <article id="yamamura2024balance">
+        <div class="meta">2024年刊行</div>
+        <h3 lang="en"><a href="https://openreview.net/forum?id=mK6TwmInTg">Appropriate Balance of Diversification and Intensification Improves Performance and Efficiency of Adversarial Attacks</a></h3>
+        <p lang="en">Keiichiro Yamamura, <strong>Issa Oe</strong>, Nozomi Hata, Hiroki Ishikura, Katsuki Fujisawa</p>
+        <p class="venue" lang="en">Transactions on Machine Learning Research</p>
+        <div class="resources">
+          <a href="https://openreview.net/forum?id=mK6TwmInTg">OpenReview</a>
+          <a href="https://openreview.net/pdf?id=mK6TwmInTg">PDF</a>
+          <a href="https://github.com/yamamura-k/efficient_diversified_attack">コード</a>
+          <a href="#yamamura2024balance">固定リンク</a>
+        </div>
+        <details>
+          <summary>研究概要</summary>
+          <p>探索範囲を広げる操作と局所的に解を改善する操作のバランスが、敵対的攻撃による頑健性評価の性能と効率に与える影響を調べました。</p>
+          <a href="https://openreview.net/forum?id=mK6TwmInTg">原文の抄録 ↗</a>
+        </details>
+      </article>
+
+      <article id="ishikura2024scheduling">
+        <div class="meta">2024年刊行</div>
+        <h3 lang="en"><a href="https://doi.org/10.1007/s13160-023-00619-1">Scheduling system for automated storage and retrieval system with multiple machines using a time-expanded network</a></h3>
+        <p lang="en">Hiroki Ishikura, Nariaki Tateiwa, Shingo Egi, <strong>Issa Oe</strong>, Nozomi Hata, Toru Mitsutake, Keiichiro Yamamura, Miyu Fujii, Katsuki Fujisawa</p>
+        <p class="venue" lang="en">Japan Journal of Industrial and Applied Mathematics, 41(1), pp. 447–474</p>
+        <div class="resources">
+          <a href="https://doi.org/10.1007/s13160-023-00619-1">DOI</a>
+          <a href="#ishikura2024scheduling">固定リンク</a>
+        </div>
+        <details>
+          <summary>研究概要</summary>
+          <p>自動倉庫で複数の搬送機器がいつどこを移動するかを、時間拡大ネットワークで表現しました。このモデルを用いて機器の運行計画を立てます。</p>
+          <a href="https://doi.org/10.1007/s13160-023-00619-1">原文の抄録 ↗</a>
+        </details>
+      </article>
+    </section>
+
+    <section id="conferences">
+      <h2>国際会議論文</h2>
+      <article id="yamamura2025reacg">
+        <div class="meta">2025年刊行</div>
+        <h3 lang="en"><a href="https://doi.org/10.1007/978-981-97-8702-9_4">Enhancing Output Diversity Improves Conjugate Gradient-Based Adversarial Attacks</a></h3>
+        <p lang="en">Keiichiro Yamamura, <strong>Issa Oe</strong>, Hiroki Ishikura, Katsuki Fujisawa</p>
+        <p class="venue" lang="en">Pattern Recognition and Artificial Intelligence (ICPRAI 2024), LNCS 14892, pp. 47–61</p>
+        <div class="resources">
+          <a href="https://doi.org/10.1007/978-981-97-8702-9_4">DOI</a>
+          <a href="https://arxiv.org/pdf/2408.03972">PDF</a>
+          <a href="https://arxiv.org/abs/2408.03972">arXiv</a>
+          <a href="https://github.com/yamamura-k/ReACG">コード</a>
+          <a href="#yamamura2025reacg">固定リンク</a>
+        </div>
+        <details>
+          <summary>研究概要</summary>
+          <p>モデルの出力の多様性がニューラルネットワークの頑健性評価に与える影響を調べ、提案手法のReACGを既存手法と比較しました。</p>
+          <a href="https://doi.org/10.1007/978-981-97-8702-9_4">原文の抄録 ↗</a>
+        </details>
+      </article>
+
+      <article id="oe2024superpixel">
+        <div class="meta">2024年刊行 <span>代表論文</span></div>
+        <h3 lang="en"><a href="https://doi.org/10.1007/978-981-99-8388-9_12">Superpixel Attack: Enhancing Black-Box Adversarial Attack with Image-Driven Division Areas</a></h3>
+        <p lang="en"><strong>Issa Oe</strong>, Keiichiro Yamamura, Hiroki Ishikura, Ryo Hamahira, Katsuki Fujisawa</p>
+        <p class="venue" lang="en">AI 2023: Advances in Artificial Intelligence (AJCAI 2023), LNCS 14471, pp. 141–152</p>
+        <div class="resources">
+          <a href="https://doi.org/10.1007/978-981-99-8388-9_12">DOI</a>
+          <a href="https://arxiv.org/pdf/2512.02062">PDF</a>
+          <a href="https://arxiv.org/abs/2512.02062">arXiv</a>
+          <a href="https://github.com/oe1307/SuperpixelAttack">コード</a>
+          <a href="#oe2024superpixel">固定リンク</a>
+        </div>
+        <details>
+          <summary>研究概要</summary>
+          <p>画像の輪郭に沿って画素をまとめるスーパーピクセルを用いて、画像分類器の頑健性を評価しました。画像を規則的な格子に分割する方法と比較しています。</p>
+          <a href="https://doi.org/10.1007/978-981-99-8388-9_12">原文の抄録 ↗</a>
+        </details>
+      </article>
+
+      <article id="yamamura2022acg">
+        <div class="meta">2022年刊行 <span>代表論文</span></div>
+        <h3 lang="en"><a href="https://proceedings.mlr.press/v162/yamamura22a.html">Diversified Adversarial Attacks based on Conjugate Gradient Method</a></h3>
+        <p lang="en">Keiichiro Yamamura, Haruki Sato, Nariaki Tateiwa, Nozomi Hata, Toru Mitsutake, <strong>Issa Oe</strong>, Hiroki Ishikura, Katsuki Fujisawa</p>
+        <p class="venue" lang="en">Proceedings of the 39th International Conference on Machine Learning (ICML 2022), PMLR 162, pp. 24872–24894</p>
+        <div class="resources">
+          <a href="https://proceedings.mlr.press/v162/yamamura22a.html">PMLR</a>
+          <a href="https://proceedings.mlr.press/v162/yamamura22a/yamamura22a.pdf">PDF</a>
+          <a href="https://arxiv.org/abs/2206.09628">arXiv</a>
+          <a href="https://github.com/yamamura-k/ACG">コード</a>
+          <a href="#yamamura2022acg">固定リンク</a>
+        </div>
+        <details>
+          <summary>研究概要</summary>
+          <p>共役勾配法を応用したニューラルネットワークの頑健性評価手法を提案しました。探索の多様性を測る指標を導入し、手法による探索経路の違いを分析しました。</p>
+          <a href="https://proceedings.mlr.press/v162/yamamura22a.html">原文の抄録 ↗</a>
+        </details>
+      </article>
+    </section>
+
+    <section id="talks">
       <h2>学会発表</h2>
-      <ol class="contents">
-        <li>
-          <b><u>Issa Oe</u></b
-          >, Improvement of black-box adversarial attacks based on discrete
-          optimization using Superpixel,
-          <a
-            href="https://optimizationworkshop2023.zib.de"
-            target="_blank" rel="noopener noreferrer"
-          >
-            The 7th ZIB-IMI-ISM-NUS-RIKEN-MODAL Workshop on Future Algorithms
-            and Applications</a
-          >, 27–30 September 2023.
-        </li>
-        <li>
-          <b><u>Issa Oe</u></b
-          >, Superpixel Attack: Enhancing Black-Box Adversarial Attack with
-          Image-Driven Division Areas,
-          <a href="https://ajcai2023.org"
-            >Australasian Joint Conference on Artificial Intelligence 2023</a
-          >, 28 November – 1 December 2023.
-        </li>
-      </ol>
+      <ul>
+        <li> <strong>Issa Oe</strong>, Superpixel Attack: Enhancing Black-Box Adversarial Attack with Image-Driven Division Areas, <a href="https://ajcai2023.org">Australasian Joint Conference on Artificial Intelligence 2023</a>, 28 November – 1 December 2023. </li>
+        <li> <strong>Issa Oe</strong>, Improvement of black-box adversarial attacks based on discrete optimization using Superpixel, <a href="https://optimizationworkshop2023.zib.de" target="_blank" rel="noopener noreferrer"> The 7th ZIB-IMI-ISM-NUS-RIKEN-MODAL Workshop on Future Algorithms and Applications</a>, 27–30 September 2023. </li>
+      </ul>
+    </section>
 
-      <h2>表彰</h2>
-      <ol class="contents">
-        <li>2018年度 九州大学 国際理学コース選抜</li>
-        <li>2024年度 九州大学 学生表彰</li>
-      </ol>
-
+    <section id="patents">
       <h2>特許</h2>
-      <ol class="contents">
-        <li>
-          イジングマシン選定装置、イジングマシン選定方法、プログラム (公開番号
-          <a
-            href="https://search.tokkyo.ai/pat/PT_2022144952?kw=%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%B7%E3%83%B3%E9%81%B8%E5%AE%9A%E8%A3%85%E7%BD%AE%E3%80%81%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%B7%E3%83%B3%E9%81%B8%E5%AE%9A%E6%96%B9%E6%B3%95%E3%80%81%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0&type=PTUT&page=1&listSize=30"
-            >JP2024040542A</a
-          >)
-        </li>
-        <li>量子計算装置（出願中、国際出願番号 PCT/JP2025/019067）</li>
-        <li>計算装置、計算方法、及び計算プログラム（出願中、国際出願番号 PCT/JP2025/043762）</li>
+      <ul>
         <li>情報処理装置及びコンパイル方法（出願中、国際出願番号 PCT/JP2026/034291）</li>
-      </ol>
-
-      <h2>本</h2>
-      <ol class="contents">
-        <li>
-          藤澤 克樹, 光武 亨, 小江 一茶, 秦 希望,
-          <a
-            href="http://www.nts-book.co.jp/item/detail/summary/buturi/20230131_210.html"
-            >量子技術の実用化と研究開発業務への導入方法</a
-          >, 技術情報協会, ISBN 978-4-86104-915-6
+        <li>イジングマシン選定装置、イジングマシン選定方法、プログラム<br />
+          特許公報 <a href="https://patents.google.com/patent/JP7795741B2/ja">JP7795741B2</a> ·
+          公開公報 <a href="https://patents.google.com/patent/JP2024040542A/ja">JP2024040542A</a>
         </li>
-      </ol>
+        <li>計算装置、計算方法、及び計算プログラム（出願中、国際出願番号 PCT/JP2025/043762）</li>
+        <li>量子計算装置（出願中、国際出願番号 PCT/JP2025/019067）</li>
+      </ul>
+    </section>
 
+    <section id="books">
+      <h2>書籍</h2>
+      <ul>
+        <li><a href="https://www.gijutu.co.jp/doc/b_2183.htm" lang="ja">量子技術の実用化と研究開発業務への導入方法</a><br />
+          藤澤 克樹、光武 亨、<strong>小江 一茶</strong>、秦 希望（分担執筆）<br />
+          技術情報協会、初版、2023年 · ISBN 978-4-86104-915-6
+        </li>
+      </ul>
+    </section>
+
+    <section id="awards">
+      <h2>表彰</h2>
+      <ul>
+        <li>2024年度 九州大学 学生表彰</li>
+        <li>2018年度 九州大学 国際理学コース選抜</li>
+      </ul>
+    </section>
+
+    <section id="thesis">
       <h2>修士課程</h2>
-      <ol class="contents">
-        <li>
-          <a
-            href="https://drive.google.com/file/d/1_njaS3tEIarKT4WRjH-Ke4ZC3YmB6dgT/view?usp=sharing"
-            >修士論文</a
-          >（題目: Proposal and Evaluation of Adversarial Attack Based on
-          Discrete Optimization Using Superpixel）
-        </li>
-        <li>
-          <a
-            href="https://drive.google.com/file/d/13RQHt7N1D4RXKYv8WifyUbYcK7AzLUGL/view?usp=sharing"
-            >修士課程における業績一覧</a
-          >
-        </li>
-      </ol>
-    </ul>
-  </div>
+      <ul>
+        <li> <a href="https://drive.google.com/file/d/1_njaS3tEIarKT4WRjH-Ke4ZC3YmB6dgT/view?usp=sharing">修士論文</a>（題目: Proposal and Evaluation of Adversarial Attack Based on Discrete Optimization Using Superpixel） </li>
+        <li> <a href="https://drive.google.com/file/d/13RQHt7N1D4RXKYv8WifyUbYcK7AzLUGL/view?usp=sharing">修士課程における業績一覧</a> </li>
+      </ul>
+    </section>
+    <a href="#top">ページ上部へ ↑</a>
+  </main>
 </body>
-
-<footer></footer>
+</html>
