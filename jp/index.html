@@ -72,15 +72,6 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="../bootstrap.min.css" />
-  <script
-    src="https://kit.fontawesome.com/7aa6324f76.js"
-    crossorigin="anonymous"
-  ></script>
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
-  />
   <link rel="stylesheet" href="../style.css" />
   <link rel="stylesheet" href="../top_page.css" />
   <link rel="icon" href="../images/icon.png" />
@@ -102,20 +93,26 @@
     </nav>
   </header>
 
-  <main id="profile" class="container" tabindex="-1">
-    <div class="row">
-      <div class="col-md-4">
-        <img src="../images/IssaOe.png" alt="小江一茶の顔写真" width="405" height="408" />
+  <main id="profile" tabindex="-1">
+    <div class="profile-layout">
+      <div class="identity">
+        <picture>
+          <source
+            type="image/webp"
+            srcset="../images/IssaOe-180.webp 1x, ../images/IssaOe-360.webp 2x"
+          />
+          <img src="../images/IssaOe.jpg" alt="小江一茶の顔写真" width="405" height="408" fetchpriority="high" />
+        </picture>
         <h1>
           <ruby>小江<rp>（</rp><rt>おえ</rt><rp>）</rp></ruby>
           <ruby>一茶<rp>（</rp><rt>いっさ</rt><rp>）</rp></ruby>
         </h1>
       </div>
 
-      <div class="col-md-8">
+      <div>
         <section id="education">
           <h2>経歴</h2>
-          <ul class="list-unstyled">
+          <ul>
             <li>九州大学 理学部 数学科, 2018–2022</li>
             <li>九州大学大学院 数理学府 修士課程, 2022–2024</li>
             <li>NTT研究所（NTT R&amp;D部門）, 2024–現在</li>
@@ -124,7 +121,7 @@
 
         <section id="interests">
           <h2>現在の研究分野</h2>
-          <ul class="list-unstyled">
+          <ul>
             <li>光量子コンピューティング</li>
             <li>量子コンパイルと最適化</li>
             <li>ボソニック量子誤り訂正</li>
@@ -132,7 +129,7 @@
           </ul>
 
           <h2>これまでの研究分野</h2>
-          <ul class="list-unstyled">
+          <ul>
             <li>敵対的機械学習</li>
             <li>離散最適化</li>
             <li>グラフ理論</li>
@@ -142,32 +139,30 @@
         <section id="links">
           <h2>リンク</h2>
 
-          <ul class="list-inline text-center">
+          <ul>
             <li>
               <a href="https://github.com/oe1307">
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="../images/social.svg#github"></use>
+                </svg>
                 <span lang="en">GitHub</span>
               </a>
             </li>
 
             <li>
               <a href="https://www.linkedin.com/in/oe1307">
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="../images/social.svg#linkedin-in"></use>
+                </svg>
                 <span lang="en">LinkedIn</span>
               </a>
             </li>
 
             <li>
               <a rel="me" href="https://orcid.org/0009-0001-7216-2143">
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa-brands fa-orcid fa-stack-2x"></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="../images/social.svg#orcid"></use>
+                </svg>
                 <span lang="en">ORCID</span>
               </a>
             </li>
@@ -176,21 +171,17 @@
               <a
                 href="https://scholar.google.com/citations?hl=ja&amp;user=GdGw7nIAAAAJ"
               >
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i
-                    class="fa-brands fa-google-scholar fa-stack-1x fa-inverse"
-                  ></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="../images/social.svg#google-scholar"></use>
+                </svg>
                 <span lang="en">Google Scholar</span>
               </a>
             </li>
             <li>
               <a href="https://www.instagram.com/issa130708/">
-                <span class="fa-stack fa-xl" aria-hidden="true">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
-                </span>
+                <svg width="42" height="42" aria-hidden="true" focusable="false">
+                  <use href="../images/social.svg#instagram"></use>
+                </svg>
                 <span lang="en">Instagram</span>
               </a>
             </li>
