@@ -1,40 +1,78 @@
 .navbar-brand#name {
-  border-bottom: 2px solid #fff;
+  border-bottom: 2px solid #153d2b;
 }
 
-body {
-  text-align: center;
+#profile .row {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 36px;
+  margin: 20px 0 0;
 }
 
-#profile h1 {
-  color: #5a5a5a;
-  font-weight: bold;
+/* Bootstrap's clearfix pseudo-elements would occupy grid cells. */
+#profile .row::before,
+#profile .row::after {
+  display: none;
 }
 
-#profile img {
-  width: 260px;
-  height: auto;
-  vertical-align: middle;
-  border: 10px solid #eee;
-  border-radius: 130px;
-}
-
-#profile h2 {
-  font-weight: bold;
+#profile .col-md-4,
+#profile .col-md-8 {
+  width: auto;
+  padding: 0;
 }
 
 #profile .col-md-4 {
-  margin-top: 35px;
+  text-align: center;
 }
 
-.fa-stack.fa-xl {
-  padding-top: 10px;
-  color: #5a5a5a;
-}
-.fa-stack:hover {
-  color: #42a5f5;
+#profile img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 50%;
 }
 
-footer {
-  padding-top: 150px;
+#education h2 {
+  margin-top: 0;
+}
+
+#profile h2 {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #cfddd5;
+}
+
+#profile .list-unstyled li + li {
+  margin-top: 6px;
+}
+
+#links ul {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+#links li {
+  padding: 0;
+  margin: 0;
+}
+
+#links a {
+  display: block;
+  text-decoration: none;
+}
+
+#links a:hover, #links a:focus {
+  color: #103e30;
+}
+
+@media (max-width: 680px) {
+  #profile .row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  #profile img {
+    max-width: 136px;
+  }
 }
