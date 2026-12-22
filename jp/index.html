@@ -1,4 +1,5 @@
 <!doctype html>
+<html lang="ja">
 <head>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta charset="utf-8" />
@@ -9,132 +10,95 @@
   <meta name="keywords" content="Issa, Oe, 小江, 一茶" />
   <title>小江 一茶 | プロフィール</title>
   <link rel="stylesheet" href="../bootstrap.min.css" />
-  <script
-    src="https://kit.fontawesome.com/7aa6324f76.js"
-    crossorigin="anonymous"
-  ></script>
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
-  />
   <link rel="stylesheet" href="../style.css" />
   <link rel="stylesheet" href="../top_page.css" />
   <link rel="icon" href="../images/icon.png" />
   <link rel="apple-touch-icon" href="../images/icon.png" />
 </head>
 
-<header>
-  <div class="navbar navbar-default navbar-static-top">
-    <div class="container">
-      <div class="navbar-brand" id="name">
-        <a href="./index.html">プロフィール</a>
-      </div>
-      <div class="navbar-brand" id="publications">
-        <a href="./publications.html">業績</a>
-      </div>
-      <div id="language">
-        <a href="../index.html">English</a> /
-        <a href="./index.html" style="color: #000">日本語</a>
-      </div>
-    </div>
-  </div>
-</header>
-
 <body>
-  <div id="profile">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4">
-          <img src="../images/IssaOe.png" />
-          <h1>
-            <ruby>小江<rp>(</rp><rt>おえ</rt></ruby>
-            <ruby>一茶<rp>)</rp><rt>いっさ</rt></ruby>
-          </h1>
-        </div>
+  <header>
+    <nav class="wrap" aria-label="メイン">
+      <a href="./index.html" aria-current="page">プロフィール</a>
+      <a href="./publications.html">業績</a>
+      <a class="language" lang="en" href="../index.html">English</a>
+    </nav>
+  </header>
 
-        <div class="col-md-8">
-          <div id="education">
-            <h2>経歴</h2>
-            <ul class="list-unstyled">
-              <li>九州大学 理学部 数学科, 2018–2022</li>
-              <li>九州大学大学院 数理学府 修士課程, 2022–2024</li>
-              <li>NTT研究所（NTT R&amp;D部門）, 2024–現在</li>
-            </ul>
-          </div>
-
-          <div id="interests">
-            <h2>現在の研究分野</h2>
-            <ul class="list-unstyled">
-              <li>光量子コンピューティング</li>
-              <li>量子コンパイルと最適化</li>
-              <li>ボソニック量子誤り訂正</li>
-              <li>ソフトウェアの高速化</li>
-            </ul>
-
-            <h2>これまでの研究分野</h2>
-            <ul class="list-unstyled">
-              <li>敵対的機械学習</li>
-              <li>離散最適化</li>
-              <li>グラフ理論</li>
-            </ul>
-          </div>
-
-          <div id="links">
-            <h2>リンク</h2>
-
-            <ul class="list-inline text-center">
-              <li>
-                <a href="https://github.com/oe1307">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-
-              <li>
-                <a href="https://www.linkedin.com/in/oe1307">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-
-              <li>
-                <a href="https://orcid.org/0009-0001-7216-2143">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa-brands fa-orcid fa-stack-2x"></i>
-                  </span>
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="https://scholar.google.com/citations?hl=ja&user=GdGw7nIAAAAJ"
-                >
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i
-                      class="fa-brands fa-google-scholar fa-stack-1x fa-inverse"
-                    ></i>
-                  </span>
-                </a>
-              </li>
-              <li>
-                <a href="https://www.instagram.com/issa130708/">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-            </ul>
-          </div>
+  <main class="wrap" id="profile">
+    <section class="intro">
+      <img src="../images/IssaOe.png" width="164" height="164" alt="小江 一茶" />
+      <div>
+        <h1><ruby>小江<rt>おえ</rt></ruby> <ruby>一茶<rt>いっさ</rt></ruby> <small lang="en">Issa Oe</small></h1>
+        <p class="role"><a href="https://www.rd.ntt/">NTT研究所</a> 研究員</p>
+        <p>光を使った量子計算を研究しています。特に、数理最適化を量子コンパイラに取り入れ、光量子回路の実行に必要なリソースを減らす方法に取り組んでいます。また、光に符号化した量子ビットのベル状態測定も研究しています。</p>
+        <div class="actions">
+          <a href="../Issa-Oe-CV.pdf" download>英文CV（PDF）</a>
+          <a href="https://www.linkedin.com/in/oe1307">連絡先（LinkedIn）</a>
         </div>
       </div>
-    </div>
-  </div>
-</body>
+    </section>
 
-<footer></footer>
+    <section id="publications">
+      <h2>代表論文</h2>
+      <article>
+        <p class="venue">最新の研究 · Physical Review Applied · 2026年12月9日採択</p>
+        <h3 lang="en"><a href="https://doi.org/10.1103/rdjr-c5dp">Linear-optical Bell-state measurement for rotation-symmetric cat codes</a></h3>
+        <p>回転対称な猫符号に符号化した2つの量子ビットのベル状態を、線形光学で測定する方法を研究しました。
+          <a href="https://arxiv.org/abs/2606.22832">arXiv:2606.22832</a>
+        </p>
+      </article>
+      <article>
+        <p class="venue">AJCAI 2023</p>
+        <h3 lang="en"><a href="https://doi.org/10.1007/978-981-99-8388-9_12">Superpixel Attack: Enhancing Black-Box Adversarial Attack with Image-Driven Division Areas</a></h3>
+      </article>
+      <article>
+        <p class="venue">ICML 2022</p>
+        <h3 lang="en"><a href="https://proceedings.mlr.press/v162/yamamura22a.html">Diversified Adversarial Attacks based on Conjugate Gradient Method</a></h3>
+      </article>
+      <a href="./publications.html">業績一覧を見る →</a>
+    </section>
+
+    <div class="columns">
+      <div id="interests">
+        <h2>現在の研究分野</h2>
+        <ul class="list-unstyled">
+          <li>光量子コンピューティング</li>
+          <li>量子コンパイルと最適化</li>
+          <li>ボソニック量子誤り訂正</li>
+          <li>ソフトウェアの高速化</li>
+        </ul>
+
+        <h2>これまでの研究分野</h2>
+        <ul class="list-unstyled">
+          <li>敵対的機械学習</li>
+          <li>離散最適化</li>
+          <li>グラフ理論</li>
+        </ul>
+      </div>
+      <div>
+        <h2>職歴</h2>
+        <p><strong>2024年–現在</strong><br />NTT研究所（NTT R&amp;D部門）研究員</p>
+        <h2>学歴</h2>
+        <p><strong>2022–2024</strong><br />九州大学大学院 数理学府 修士課程</p>
+        <p><strong>2018–2022</strong><br />九州大学 理学部 数学科</p>
+      </div>
+    </div>
+
+    <details>
+      <summary>学会紹介用の略歴</summary>
+      <p>小江 一茶（おえ いっさ）。2024年に九州大学大学院数理学府修士課程を修了し、同年NTTに入社。大学院では離散最適化と敵対的機械学習を研究。現在は光量子コンピューティング、量子コンパイル、ボソニック量子誤り訂正に取り組む。</p>
+    </details>
+  </main>
+
+  <footer class="wrap">
+    <div class="links">
+      <a href="https://scholar.google.com/citations?hl=ja&amp;user=GdGw7nIAAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0009-0001-7216-2143">ORCID</a>
+      <a href="https://github.com/oe1307">GitHub</a>
+      <a href="https://www.instagram.com/issa130708/">Instagram</a>
+    </div>
+    <p>最終更新日 <time datetime="2026-12-22">2026年12月22日</time></p>
+  </footer>
+</body>
+</html>

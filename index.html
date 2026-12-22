@@ -1,4 +1,5 @@
 <!doctype html>
+<html lang="en">
 <head>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta charset="utf-8" />
@@ -7,131 +8,97 @@
     content="HwmcakD3WKaIhZIB5sSplS7luvZMq9J4zN0-T7b1-IU"
   />
   <meta name="keywords" content="Issa, Oe, 小江, 一茶" />
-  <title>Issa Oe–Researcher</title>
+  <title>Issa Oe | Researcher</title>
   <link rel="stylesheet" href="./bootstrap.min.css" />
-  <script
-    src="https://kit.fontawesome.com/7aa6324f76.js"
-    crossorigin="anonymous"
-  ></script>
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
-  />
   <link rel="stylesheet" href="./style.css" />
   <link rel="stylesheet" href="./top_page.css" />
   <link rel="icon" href="./images/icon.png" />
   <link rel="apple-touch-icon" href="./images/icon.png" />
 </head>
 
-<header>
-  <div class="navbar navbar-default navbar-static-top">
-    <div class="container">
-      <div class="navbar-brand" id="name">
-        <a href="./index.html">Profile</a>
-      </div>
-      <div class="navbar-brand" id="publications">
-        <a href="./publications.html">Publications</a>
-      </div>
-      <div id="language">
-        <a href="./index.html" style="color: #000">English</a> /
-        <a href="./jp/index.html">日本語</a>
-      </div>
-    </div>
-  </div>
-</header>
-
 <body>
-  <div id="profile">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4">
-          <img src="./images/IssaOe.png" />
-          <h1>Issa Oe</h1>
-        </div>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="./index.html" aria-current="page">Profile</a>
+      <a href="./publications.html">Publications</a>
+      <a class="language" lang="ja" href="./jp/index.html">日本語</a>
+    </nav>
+  </header>
 
-        <div class="col-md-8">
-          <div id="education">
-            <h2>Experience &amp; Education</h2>
-            <ul class="list-unstyled">
-              <li>Bachelor’s degree in Mathematics, Kyushu University, 2018–2022</li>
-              <li>Master’s degree in Mathematics, Kyushu University, 2022–2024</li>
-              <li>NTT Inc., 2024–Present</li>
-            </ul>
-          </div>
-
-          <div id="interests">
-            <h2>Current Research Interests</h2>
-            <ul class="list-unstyled">
-              <li>Optical quantum computing</li>
-              <li>Quantum compilation and optimization</li>
-              <li>Bosonic quantum error correction</li>
-              <li>Software acceleration</li>
-            </ul>
-
-            <h2>Previous Research Interests</h2>
-            <ul class="list-unstyled">
-              <li>Adversarial machine learning</li>
-              <li>Discrete optimization</li>
-              <li>Graph theory</li>
-            </ul>
-          </div>
-
-          <div id="links">
-            <h2>Links</h2>
-
-            <ul class="list-inline text-center">
-              <li>
-                <a href="https://github.com/oe1307">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-
-              <li>
-                <a href="https://www.linkedin.com/in/oe1307">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-
-              <li>
-                <a href="https://orcid.org/0009-0001-7216-2143">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa-brands fa-orcid fa-stack-2x"></i>
-                  </span>
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="https://scholar.google.com/citations?hl=ja&user=GdGw7nIAAAAJ"
-                >
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i
-                      class="fa-brands fa-google-scholar fa-stack-1x fa-inverse"
-                    ></i>
-                  </span>
-                </a>
-              </li>
-              <li>
-                <a href="https://www.instagram.com/issa130708/">
-                  <span class="fa-stack fa-xl">
-                    <i class="fa fa-circle fa-stack-2x"></i>
-                    <i class="fa fa-instagram fa-stack-1x fa-inverse"></i>
-                  </span>
-                </a>
-              </li>
-            </ul>
-          </div>
+  <main class="wrap" id="profile">
+    <section class="intro">
+      <img src="./images/IssaOe.png" width="164" height="164" alt="Issa Oe" />
+      <div>
+        <h1>Issa Oe <small lang="ja">小江 一茶</small></h1>
+        <p class="role">Researcher at <a href="https://www.rd.ntt/e/">NTT R&amp;D</a></p>
+        <p>I study how to run quantum computations with light. I use mathematical optimization to explore how quantum compilers can reduce the resources needed for optical quantum circuits. I also study how to perform Bell-state measurements on qubits encoded in light.</p>
+        <div class="actions">
+          <a href="./Issa-Oe-CV.pdf" download>Academic CV (PDF)</a>
+          <a href="https://www.linkedin.com/in/oe1307">Contact via LinkedIn</a>
         </div>
       </div>
-    </div>
-  </div>
-</body>
+    </section>
 
-<footer></footer>
+    <section id="publications">
+      <h2>Selected publications</h2>
+      <article>
+        <p class="venue">Latest work · Physical Review Applied · Accepted 9 December 2026</p>
+        <h3 lang="en"><a href="https://doi.org/10.1103/rdjr-c5dp">Linear-optical Bell-state measurement for rotation-symmetric cat codes</a></h3>
+        <p>We investigate how to use linear optics to measure Bell states of two qubits encoded in rotation-symmetric cat codes.
+          <a href="https://arxiv.org/abs/2606.22832">arXiv:2606.22832</a>
+        </p>
+      </article>
+      <article>
+        <p class="venue">AJCAI 2023</p>
+        <h3 lang="en"><a href="https://doi.org/10.1007/978-981-99-8388-9_12">Superpixel Attack: Enhancing Black-Box Adversarial Attack with Image-Driven Division Areas</a></h3>
+      </article>
+      <article>
+        <p class="venue">ICML 2022</p>
+        <h3 lang="en"><a href="https://proceedings.mlr.press/v162/yamamura22a.html">Diversified Adversarial Attacks based on Conjugate Gradient Method</a></h3>
+      </article>
+      <a href="./publications.html">View all publications →</a>
+    </section>
+
+    <div class="columns">
+      <div id="interests">
+        <h2>Current Research Interests</h2>
+        <ul class="list-unstyled">
+          <li>Optical quantum computing</li>
+          <li>Quantum compilation and optimization</li>
+          <li>Bosonic quantum error correction</li>
+          <li>Software acceleration</li>
+        </ul>
+
+        <h2>Previous Research Interests</h2>
+        <ul class="list-unstyled">
+          <li>Adversarial machine learning</li>
+          <li>Discrete optimization</li>
+          <li>Graph theory</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Experience</h2>
+        <p><strong>2024–Present</strong><br />Researcher, NTT Inc.</p>
+        <h2>Education</h2>
+        <p><strong>2022–2024</strong><br />Master’s degree in Mathematics, Kyushu University</p>
+        <p><strong>2018–2022</strong><br />Bachelor’s degree in Mathematics, Kyushu University</p>
+      </div>
+    </div>
+
+    <details>
+      <summary>Short biography for conferences</summary>
+      <p>Issa Oe is a researcher at NTT. Oe earned a master’s degree in mathematics from Kyushu University in 2024, where he studied discrete optimization and adversarial machine learning. Oe’s current research focuses on optical quantum computing, quantum compilation, and bosonic quantum error correction.</p>
+    </details>
+  </main>
+
+  <footer class="wrap">
+    <div class="links">
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=GdGw7nIAAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0009-0001-7216-2143">ORCID</a>
+      <a href="https://github.com/oe1307">GitHub</a>
+      <a href="https://www.instagram.com/issa130708/">Instagram</a>
+    </div>
+    <p>Last updated <time datetime="2026-12-22">22 December 2026</time></p>
+  </footer>
+</body>
+</html>
