@@ -25,17 +25,18 @@ html {
 }
 
 #language {
-  color: #5a5a5a;
+  color: #153d2b;
   margin-top: 60px;
   text-align: right;
 }
 
 #language a {
-  color: #5a5a5a;
-  text-decoration: none;
+  color: #153d2b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
-main, #profile > .container {
+main, main.container {
   width: 100%;
   max-width: 840px;
   margin: auto;
@@ -45,7 +46,7 @@ main, #profile > .container {
   overflow-wrap: anywhere;
 }
 
-main a, #profile a, summary {
+main a, summary {
   color: #146044;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -67,7 +68,32 @@ h2 {
     padding: 15px 10px;
   }
 
-  main, #profile > .container {
+  main, main.container {
     padding: 12px 16px 40px;
   }
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 1100;
+  left: 12px;
+  top: 12px;
+  transform: translateY(calc(-100% - 20px));
+  background: #fff;
+  color: #153d2b;
+  padding: 10px 16px;
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid #123f68;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
+}
+
+[tabindex="-1"] {
+  scroll-margin-top: 8px;
 }

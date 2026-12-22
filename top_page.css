@@ -47,7 +47,7 @@
 
 #links ul {
   display: flex;
-  gap: 10px;
+  gap: 14px 20px;
   flex-wrap: wrap;
   margin: 0;
 }
@@ -58,12 +58,17 @@
 }
 
 #links a {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
   text-decoration: none;
 }
 
 #links a:hover, #links a:focus {
   color: #103e30;
+  text-decoration: underline;
 }
 
 @media (max-width: 680px) {
